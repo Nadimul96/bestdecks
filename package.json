@@ -42,7 +42,7 @@
     "@dnd-kit/utilities": "^3.2.2",
     "@libsql/client": "0.17.4",
     "@libsql/kysely-libsql": "^0.4.1",
-    "better-auth": "1.7.7",
+    "better-auth": "1.7.16",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
